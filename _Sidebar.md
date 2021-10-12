@@ -1,20 +1,21 @@
 **Useful techniques**
 * [Tile mapping](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-mapping)
 * [Tile animation](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-animation)  
+***
 **All API functions**  
-btn  
-cls  
-circ & circb  
-elli & ellib  
-exit  
-font  
-line  
-map  
-mget & mset  
-pix  
-print  
-rect & rectb  
-sfx  
-spr  
-trace  
-tri & trib  
+* btn  
+* cls  
+* circ & circb  
+* elli & ellib  
+* exit  
+* font  
+* line  
+* map  
+* mget & mset  
+* pix  
+* print  
+* rect & rectb  
+* sfx  
+* spr  
+* trace  
+* tri & trib  
