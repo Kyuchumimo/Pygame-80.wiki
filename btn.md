@@ -19,7 +19,7 @@ x=70
 y=25
 btnLabel=["Up","Down","Left","Right","Btn A","Btn B"]
 while True:
-    cls([0x1a,0x1c,0x2c])
+    cls(db16[0])
 
     print("Key Test Project",x,y)
     print("Btn",x,y+15,db16[2])
