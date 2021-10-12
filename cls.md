@@ -4,7 +4,7 @@
 
 ## Parameters
 
-* **color** : RGB list or HEX color****
+* **color** : RGB list or HEX color
 
 ## Description
 
