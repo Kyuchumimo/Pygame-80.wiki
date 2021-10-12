@@ -3,7 +3,7 @@
 * [Tile animation](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-animation)  
 ***
 **All API functions**  
-* btn  
+* [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn)  
 * cls  
 * circ & circb  
 * elli & ellib  
