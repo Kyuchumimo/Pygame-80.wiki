@@ -16,19 +16,19 @@ x=70
 y=25
 btnLabel=["Up","Down","Left","Right","Btn A","Btn B"]
 while True:
-  cls([0x1a,0x1c,0x2c])
+    cls([0x1a,0x1c,0x2c])
 
-  print("Key Test Project",x,y)
-  print("Btn",x,y+15,[0x30,0x34,0x6d])
-  print("1P",x+50,y+15,[0x30,0x34,0x6d])
+    print("Key Test Project",x,y)
+    print("Btn",x,y+15,[0x30,0x34,0x6d])
+    print("1P",x+50,y+15,[0x30,0x34,0x6d])
 
-  for i in range(0,6):
-    print(btnLabel[i],x,y+(i+2)*10+5)
+    for i in range(0,6):
+        print(btnLabel[i],x,y+(i+2)*10+5)
 
     # gamepad 1
-    if btn(i):
-      print("On",x+50,y+(i+2)*10+5,[0x6d,0xaa,0x2c])
-    else:
-      print("Off",x+47,y+(i+2)*10+5,[0xd0,0x46,0x48])
+        if btn(i):
+            print("On",x+50,y+(i+2)*10+5,[0x6d,0xaa,0x2c])
+        else:
+            print("Off",x+47,y+(i+2)*10+5,[0xd0,0x46,0x48])
 ```
 The gamepad states (On/Off) are updated each frame as you press and release the buttons.**
