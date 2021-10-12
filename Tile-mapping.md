@@ -4,11 +4,12 @@
 * A 128x128 tileset in .bmp format
 > The tilesets must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
 
-* An 2D array deepcopy called VRAM. This 2D array should be sorted with numpy in mind
+* An 2D array deepcopy called VRAM. This 2D array should be sorted with numpy in mind  
+
 example:
 ```
 map0 = np.array([[0,1],
-                     [2,3]])
+                 [2,3]])
 
 VRAM = np.copy(map0)
 ```
@@ -17,3 +18,4 @@ VRAM = np.copy(map0)
 > * VRAM is a deepcopy of a provided 2D array, it is used for tile placement and check for collisions. This 2D array is writable
 > * PPU is a deepcopy of VRAM, it is used to change the way the tiles are displayed on the screen, for example, to animate tiles. This 2D array is volatile
 
+One way to make tilemaps is with the use of external programs such as Tiled, then export the tilemap to .csv and convert it into an 2D array for numpy (see [tools/csv-to-array.py](https://github.com/Kyuchumimo/Pygame-80/blob/main/tools/csv-to-array.py))
