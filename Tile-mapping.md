@@ -4,7 +4,7 @@
 * A 128x128 tileset in .bmp format
 > The tilesets must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
 
-* A 2D array deepcopy called VRAM. This 2D array should be arranged with numpy in mind for things like NumPy's built-in Fancy indexing later. 
+* A 2D array deepcopy called VRAM. This 2D array should be arranged with NumPy in mind for things like NumPy's built-in Fancy Indexing later. 
 
 example:
 ```
