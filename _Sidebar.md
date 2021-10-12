@@ -4,7 +4,7 @@
 ***
 **All API functions**  
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn)  
-* cls  
+* [cls](https://github.com/Kyuchumimo/Pygame-80/wiki/cls)  
 * circ & circb  
 * elli & ellib  
 * exit  
