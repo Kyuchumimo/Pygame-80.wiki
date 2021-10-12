@@ -8,7 +8,7 @@
 ## Description
 This function allows you to read the status of one of the buttons attached to TIC. The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was just pressed, use btnp instead,
 ## Old example courtesy of Rain_Effect:
-file:///home/jesusr/Desktop/btn0.gif
+???
 ```
 #Key Test Project
 #By Rain_Effect, edited by Kyuchumimo
