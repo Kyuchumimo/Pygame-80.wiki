@@ -14,7 +14,7 @@ map0 = np.array([[0,1],
 VRAM = np.copy(map0)
 ```
 
-> The map function currently depends on at least 2 things.
+> The map function currently depends on at least the following 2D arrays:
 > * VRAM is a deepcopy of a provided 2D array, it is used for tile placement and check for collisions. This 2D array is writable
 > * PPU is a deepcopy of VRAM, it is used to change the way the tiles are displayed on the screen, for example, to animate tiles. This 2D array is volatile
 
