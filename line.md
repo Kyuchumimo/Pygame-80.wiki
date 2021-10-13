@@ -4,7 +4,7 @@
 ## Parameters
 * **x0, y0** : the coordinates of the start of the line
 * **x1, y1** : the coordinates of the end of the line
-* **color**: the index of the color in the current palette
+* **color**: the RGB list or HEX color of the desired color
 
 ## Description
 Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.
