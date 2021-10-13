@@ -62,5 +62,32 @@ while True:
 #####################################
 ```
 ## Example 2
-???
-???
+![](https://user-images.githubusercontent.com/74131798/137068530-cbb5b75e-c873-4603-8072-acbfe03a9376.gif)
+```py
+#####################################
+
+import random
+db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
+# title: circ example
+# author: Al Rado, edited by Kyuchumimo
+# desc: particular qualities 'circ'
+# script: python
+
+cls(db16[15])
+
+SCREEN_WIDTH=240
+SCREEN_HEIGHT=136
+STEP=20
+
+for radius in range(1,7):
+    #vertical
+    circ(radius,radius*STEP,radius,db16[0])
+    circ(SCREEN_WIDTH-radius-1,radius*STEP,radius,db16[0])# minus one!
+    #horizontal
+    circ(radius*STEP,radius,radius,db16[0])
+    circ(radius*STEP,SCREEN_HEIGHT-radius-1,radius,db16[0])# minus one!
+
+while True:
+
+#####################################
+```
