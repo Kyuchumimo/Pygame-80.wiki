@@ -14,7 +14,7 @@
 * mget & mset  
 * pix  
 * print  
-* rect & rectb  
+* [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & rectb  
 * sfx  
 * spr  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
