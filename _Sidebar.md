@@ -17,6 +17,6 @@
 * rect & rectb  
 * sfx  
 * spr  
-* time  
+* [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * trace  
 * tri & trib  
