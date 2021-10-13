@@ -10,7 +10,7 @@
 This function draws a filled circle of the desired **radius** and **color** with its center at **x**, **y**.
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137065258-170c7504-6349-4336-b819-a757c9c67fa4.gif)
+![](https://user-images.githubusercontent.com/74131798/137066897-e0f75dee-a65c-4c60-9bec-d9247b3d4454.gif)
 ```py
 #####################################
 
