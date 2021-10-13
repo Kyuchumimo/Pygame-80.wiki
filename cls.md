@@ -33,7 +33,7 @@ while True:
     #Make a background for the text
     rect(0,0,240,8,0)
     #Ouput a text with function call
-    print("cls({})  --Use Up/Down to change color".format(c))
+    print('cls({})  --Use Up/Down to change color'.format(c))
 
 #####################################
 ```
