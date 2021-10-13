@@ -8,7 +8,7 @@
 This function returns the number of _milliseconds_ elapsed since the game began execution. Useful for keeping track of time, animating items and triggering events.
 
 ## Example
-???
+![](https://user-images.githubusercontent.com/74131798/137072908-c932778e-8363-44bf-a87d-ea451d75067a.gif)
 ```py
 #####################################
 
