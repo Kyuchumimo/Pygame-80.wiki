@@ -12,7 +12,7 @@
 This function draws a filled rectangle of the desired size and color at the specified position. If you only need to draw the border or outline of a rectangle (ie not filled) see rectb
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137207987-788622e2-e68b-4cb0-81e9-7b91703670d9.gif)
+![](https://user-images.githubusercontent.com/74131798/137208300-630a94c9-7f59-4825-a327-5bce71a6b1df.gif)
 ```py
 #####################################
 
