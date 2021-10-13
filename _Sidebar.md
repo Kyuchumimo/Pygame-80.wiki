@@ -6,7 +6,7 @@
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn)  
 * [cls](https://github.com/Kyuchumimo/Pygame-80/wiki/cls)  
 * [circ](https://github.com/Kyuchumimo/Pygame-80/wiki/circ) & [circb](https://github.com/Kyuchumimo/Pygame-80/wiki/circb)  
-* elli & ellib  
+* [elli](https://github.com/Kyuchumimo/Pygame-80/wiki/elli) & ellib  
 * exit  
 * font  
 * line  
