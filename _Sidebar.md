@@ -9,7 +9,7 @@
 * [elli](https://github.com/Kyuchumimo/Pygame-80/wiki/elli) & [ellib](https://github.com/Kyuchumimo/Pygame-80/wiki/ellib)  
 * exit  
 * font  
-* line  
+* [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
 * map  
 * mget & mset  
 * pix  
