@@ -5,7 +5,7 @@
 **All API functions**  
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn)  
 * [cls](https://github.com/Kyuchumimo/Pygame-80/wiki/cls)  
-* circ & circb  
+* [circ](https://github.com/Kyuchumimo/Pygame-80/wiki/circ) & circb  
 * elli & ellib  
 * exit  
 * font  
