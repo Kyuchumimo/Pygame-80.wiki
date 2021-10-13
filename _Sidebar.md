@@ -17,5 +17,6 @@
 * rect & rectb  
 * sfx  
 * spr  
+* time  
 * trace  
 * tri & trib  
