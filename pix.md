@@ -1,5 +1,8 @@
 # pix
+_This function depends on NumPy library._
+
 `pix x y color` Draw a pixel in the specified color
+
 `pix x y -> color` Retrieve a pixel's color
 
 ## Parameters
@@ -7,7 +10,7 @@
 * **color** : the RGB list or HEX color to draw
 
 ## Returns
-* **color** : the RGB list or HEX color at the specified coordinates.
+* **color** : the RGB list at the specified coordinates.
 
 ## Description
 This function can read or write individual pixel color values. When called with a **color** argument , the pixel at the specified coordinates is set to that color. When called with only **x** **y** arguments, the color of the pixel at the specified coordinates is returned.
