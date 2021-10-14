@@ -32,3 +32,27 @@ while True:
 
 #####################################
 ```
+## Read a pixel's color
+![](https://user-images.githubusercontent.com/74131798/137262148-ef3b29e0-9a1e-4d30-8058-47c3316514e4.gif)
+```
+#####################################
+
+db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
+#demo pix read
+t=0
+#Draw some background
+cls(db16[0])
+for i in range(0,16):
+    rect(9*i,6*i,6*i,3*i,db16[i])
+
+while True:
+    if(t>12): #wait some time
+        t=0
+        for x in range(0,240,2):              #every 2 pixel in width
+            for y in range(0,136,2):          #every 2 pixel in height
+                c=list(db16).index(pix(x,y))  #take color
+                c=(c+1)%15                    #change it
+                pix(x,y,db16[c])              #put it back
+    t=t+1
+
+#####################################
