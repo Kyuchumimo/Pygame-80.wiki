@@ -10,7 +10,7 @@
 Draws the circumference of a circle with its center at **x**, **y** using the **radius** and **color** requested.
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137185389-75c37abb-1a69-4826-9866-67a19e9b01be.gif)
+![](https://user-images.githubusercontent.com/74131798/137245340-e3ad180c-e416-45bd-87cc-98d5a16429ef.gif)
 ```py
 #####################################
 
