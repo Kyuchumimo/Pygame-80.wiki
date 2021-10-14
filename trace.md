@@ -1,4 +1,5 @@
 # trace
+_This function depends on builtins Python 3.x built-in module._
 `trace message [color]`
 
 ## Parameters
