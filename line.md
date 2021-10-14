@@ -7,7 +7,7 @@
 * **color**: the RGB list or HEX color of the desired color
 
 ## Description
-Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.
+Draws a straight line from point (**x0**,**y0**) to point (**x1**,**y1**) in the specified **color**.
 
 ## Example
 ![](https://user-images.githubusercontent.com/74131798/137204079-3a21b8ee-c221-4360-9189-1ee4c4cd3dcc.gif)
