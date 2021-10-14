@@ -25,7 +25,7 @@ while True:
     cls(db16[0])
 
     #lines
-    for i in range(math.ceil(t%8),135,8):
+    for i in range(math.ceil(t%8),136,8):
         line(i,0,0,135-i,db16[8])
         line(i,135,135,135-i,db16[6])
         t=t+0.01
