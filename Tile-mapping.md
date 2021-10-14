@@ -2,7 +2,7 @@
 
 ### Requirements to provide
 * A 128x128 tileset in .bmp format
-> The tilesets must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
+> Tilesets must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
 
 * A 2D array deepcopy called VRAM. This 2D array should be arranged with NumPy in mind to be able to do things like NumPy's built-in Fancy Indexing later. 
 
