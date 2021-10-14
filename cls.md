@@ -15,7 +15,7 @@ The function is often called inside a while loop, clearing the screen before eac
 _Tip_: You can create some interesting effects by not calling cls(), allowing frames to stack on top of each other - or using it repeatedly to "flash" the screen when some special event occurs.
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137246935-5fbb7474-b9de-4d44-9196-725b8d40b1b4.gif)
+![](https://user-images.githubusercontent.com/74131798/137247197-df6c901d-6a0d-41ea-abe0-990b928f952b.gif)
 ```py
 #####################################
 
