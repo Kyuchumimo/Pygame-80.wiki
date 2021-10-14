@@ -12,7 +12,7 @@
 * [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
 * map  
 * mget & mset  
-* pix  
+* [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
 * print  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & rectb  
 * sfx  
