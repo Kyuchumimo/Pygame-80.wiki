@@ -18,5 +18,5 @@
 * sfx  
 * spr  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
-* trace  
+* [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
 * tri & trib  
