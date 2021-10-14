@@ -25,14 +25,14 @@ while True:
     print("Btn",x,y+15,db16[2])
     print("1P",x+50,y+15,db16[2])
 
-    for i in range(0,6):
-        print(btnLabel[i],x,y+(i+2)*10+5)
+    for i in range(1,7):
+        print(btnLabel[i-1],x,y+(i+1)*10+5)
 
     # gamepad 1
-        if btn(i):
-            print("On",x+50,y+(i+2)*10+5,db16[11])
+        if btn(i-1):
+            print("On",x+50,y+(i+1)*10+5,db16[11])
         else:
-            print("Off",x+47,y+(i+2)*10+5,db16[6])
+            print("Off",x+47,y+(i+1)*10+5,db16[6])
 
 #####################################
 ```
