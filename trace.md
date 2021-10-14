@@ -4,8 +4,8 @@ _This function depends on builtins Python 3.x built-in module._
 `trace message [color]`
 
 ## Parameters
-* message : the message to print in the console. Can be a 'string' or variable.
-* color : the RGB list or HEX color of the desired color
+* **message** : the message to print in the console. Can be a 'string' or variable.
+* **color** : the RGB list or HEX color of the desired color
 
 ## Description
 This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified.
