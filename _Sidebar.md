@@ -15,7 +15,7 @@
 * [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
 * print  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & rectb  
-* sfx  
+* [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
 * spr  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
