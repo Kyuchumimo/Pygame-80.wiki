@@ -13,7 +13,7 @@ _This function depends on sound effects (sfx) provided in assets/sfx filepath._
 * **id** : the SFX id (0..n), or -1 to stop playing
 * **note (Not supported)** : the note number (0..95) or name (ex: C#3)
 * **duration** : the duration (number of ticks) (0 by default, which plays continuously)
-* **channel** : the audio channel to use (0..n)
+* **channel** : the audio channel to use (0..defaults to 3)
 * **volume** : the volume (0..15) (defaults to 15)
 * **speed (Not supported)** : the speed (-4..3) (defaults to 0)
 
