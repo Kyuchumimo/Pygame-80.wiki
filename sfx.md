@@ -22,6 +22,6 @@ This function will play the sound with **id** in assets/sfx filepath. Calling th
 
 The **duration** specifies how many ticks to play the sound for; since TIC-80 runs at 60 frames per second, a value of 30 represents half a second. A value of 0 will play the sound continuously.
 
-The **channel** parameter indicates which of the channels to use. Allowed values are 0 to n.
+The **channel** parameter indicates which of the channels to use. Allowed values are 0 to defaults to 3.
 
 **Volume** can be between 0 and 15.
