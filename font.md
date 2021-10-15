@@ -15,4 +15,4 @@ _This function depends on spritesheets (spr) provided in assets/spr filepath._
 * **scale** : font scaling (defaults to 1)
 
 ## Description
-This function will draw text to the screen using the foreground spritesheet as the font. Sprite #256 is used for ASCII code 0, #257 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the sprite with sprite #321 (256+65). 
+This function will draw **text** to the screen using the foreground spritesheet as the font. Sprite #256 is used for ASCII code 0, #257 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the sprite with sprite #321 (256+65). 
