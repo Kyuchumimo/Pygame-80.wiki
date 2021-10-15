@@ -11,11 +11,11 @@ _This function depends on sound effects (sfx) provided in assets/sfx filepath._
 
 ## Parameters
 * **id** : the SFX id (0..n), or -1 to stop playing
-* **note (Not supported)** : the note number (0..95) or name (ex: C#3)
+* **note (Not supported)** : ~~the note number (0..95) or name (ex: C#3)~~
 * **duration** : the duration (number of ticks) (0 by default, which plays continuously)
 * **channel** : the audio channel to use (0..defaults to 3)
 * **volume** : the volume (0..15) (defaults to 15)
-* **speed (Not supported)** : the speed (-4..3) (defaults to 0)
+* **speed (Not supported)** : ~~the speed (-4..3) (defaults to 0)~~
 
 ## Description
 This function will play the sound with **id** in assets/sfx filepath. Calling the function with an **id** of -1 will stop playing the channel.
