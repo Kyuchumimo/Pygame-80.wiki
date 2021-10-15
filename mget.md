@@ -12,4 +12,4 @@ This function returns the tile at the specified TILEMAP coordinates, the top lef
 
 ### Related
 * map
-* mset
+* [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)
