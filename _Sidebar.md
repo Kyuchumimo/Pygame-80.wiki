@@ -19,4 +19,4 @@
 * spr  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
-* tri & trib  
+* [tri](https://github.com/Kyuchumimo/Pygame-80/wiki/tri) & trib  
