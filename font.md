@@ -8,7 +8,7 @@ _This function depends on spritesheets (spr) provided in assets/spr filepath._
 * **text** : the string to be printed
 * **x** : x coordinate of print position
 * **y** : y coordinate of print position
-* **colorkey** : colorkey : the RGB list or HEX color of the color that will be used as transparent color. Not setting this parameter will make the font opaque.
+* **colorkey** : the RGB list or HEX color of the color that will be used as transparent color. Not setting this parameter will make the font opaque.
 * **char width** : distance between start of each character, in pixels
 * **char height** : distance vertically between start of each character, in pixels, when printing multi-line text.
 * **fixed** : indicates whether the font is fixed width (defaults to false ie variable width)
