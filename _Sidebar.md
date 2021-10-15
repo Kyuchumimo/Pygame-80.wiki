@@ -11,7 +11,7 @@
 * font  
 * [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
 * map  
-* mget & mset  
+* [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
 * [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
 * print  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & rectb  
