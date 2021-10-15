@@ -8,7 +8,7 @@
 * [circ](https://github.com/Kyuchumimo/Pygame-80/wiki/circ) & [circb](https://github.com/Kyuchumimo/Pygame-80/wiki/circb)  
 * [elli](https://github.com/Kyuchumimo/Pygame-80/wiki/elli) & [ellib](https://github.com/Kyuchumimo/Pygame-80/wiki/ellib)  
 * exit  
-* font  
+* [font](https://github.com/Kyuchumimo/Pygame-80/wiki/font)  
 * [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
 * map  
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
