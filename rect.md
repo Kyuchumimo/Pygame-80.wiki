@@ -9,7 +9,7 @@
 * **color** : the RGB list or HEX color of the desired color that will be used to fill the rectangle
 
 ## Description
-This function draws a filled rectangle of the desired size and color at the specified position. If you only need to draw the border or outline of a rectangle (ie not filled) see rectb
+This function draws a filled rectangle of the desired size and color at the specified position. If you only need to draw the border or outline of a rectangle (ie not filled) see [rectb](https://github.com/Kyuchumimo/Pygame-80/wiki/rectb)
 
 ## Example
 ![](https://user-images.githubusercontent.com/74131798/137208300-630a94c9-7f59-4825-a327-5bce71a6b1df.gif)
