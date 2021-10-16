@@ -8,7 +8,7 @@ See the example below for a demo of this behavior.
 Once execution is interrupted you are returned to the console.
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137567532-32cc453c-cabf-4339-b2d6-a16b355dc847.gif)
+![](https://user-images.githubusercontent.com/74131798/137567684-a84dfd87-a812-4c40-8fdf-201d96e9179e.gif)
 ```
 #####################################
 
