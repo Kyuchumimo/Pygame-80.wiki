@@ -54,3 +54,4 @@ while True:
 
 #####################################
 ```
+For list of ASCII codes, please refer to [this link](https://simple.m.wikipedia.org/wiki/ASCII#Extended_ASCII)
