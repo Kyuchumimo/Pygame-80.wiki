@@ -6,7 +6,7 @@
 ## Output
 * **pressed** : button is pressed (true/false)
 ## Description
-This function allows you to read the status of one of the buttons attached to TIC. The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was just pressed, use btnp instead,
+This function allows you to read the status of one of the buttons attached to TIC. The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was just pressed, use btnp instead.
 ## Old example courtesy of Rain_Effect:
 ![](https://user-images.githubusercontent.com/74131798/137249108-a2717350-d51c-4174-a112-aba7e2918b79.gif)
 ```py
