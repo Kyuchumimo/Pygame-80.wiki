@@ -1,4 +1,6 @@
 # exit
+This function depends on sys Python 3.x built-in module.
+
 `exit`
 
 This function causes program execution to be interrupted.
