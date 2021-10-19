@@ -8,7 +8,7 @@
 
 ## Description
 
-This function clears/fills the entire screen using **color**. If no parameter is passed, #1A1C2C RGB color is used.
+This function clears/fills the entire screen using **color**. If no parameter is passed, [0x1a,0x1c,0x2c] RGB list color is used.
 
 The function is often called inside a while loop, clearing the screen before each frame, but this is not mandatory. If you're drawing to the entire screen each frame (for example with sprites, the map or primitive shapes) there is no need to clear the screen beforehand.
 
