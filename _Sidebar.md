@@ -14,6 +14,7 @@
 * map  
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
 * [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
+* pmem
 * print  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & [rectb](https://github.com/Kyuchumimo/Pygame-80/wiki/rectb)  
 * [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
