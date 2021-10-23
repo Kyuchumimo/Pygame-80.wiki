@@ -1,10 +1,10 @@
 [map](https://github.com/nesbox/TIC-80/wiki/map) function provides Pygame tile mapping capabilities similar to TIC-80.
 
 ### Requirements to provide
-* A 128x128 tileset in .bmp format
+* A 128x128 Bitmap in .bmp format
 > .bmp files must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
 
-* A Comma Separated Values (CSV) file in .csv format
+* A Comma Separated Values file in .csv format
 > .csv files must be saved in numerical order starting with 0.csv, then 1.csv and so on within an assets/map path
 
 The map function currently depends on at least the following 2D arrays:
