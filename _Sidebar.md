@@ -18,7 +18,7 @@
 * print  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & [rectb](https://github.com/Kyuchumimo/Pygame-80/wiki/rectb)  
 * [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
-* spr  
+* [spr](https://github.com/Kyuchumimo/Pygame-80/wiki/spr)  
 * sync  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
