@@ -1,4 +1,7 @@
 # spr
+🖻 _This function depends on tilesets provided in assets/map filepath._  
+🖻 _This function depends on spritesheets provided in assets/spr filepath._
+
 `spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
 
 ## Parameters
