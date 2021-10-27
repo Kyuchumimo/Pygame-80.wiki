@@ -1,5 +1,5 @@
 # font
-_This function depends on spritesheets (spr) provided in assets/spr filepath._
+🖻 _This function depends on spritesheets (spr) provided in assets/spr filepath._
 
 `font text, x, y, [colorkey], [char width], [char height], [fixed=false], [scale=1]`
 
