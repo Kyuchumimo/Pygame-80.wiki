@@ -1,7 +1,7 @@
 # spr
 
 ## Parameters
-* **id** : index of the sprite (0..255) (only sprites access. This will be changed in the future)
+* **id** : index of the sprite (0..512)
 * **x, y** : screen coordinates of top left corner of sprite.
 * **colorkey** : RGB list or HEX color in the sprite that will be used as transparent color. Use -1 if you want an opaque sprite.
 * **scale** : scale factor applied to sprite.
