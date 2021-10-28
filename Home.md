@@ -6,7 +6,7 @@
 | Sprites  | Defaults to 256 foreground sprites and 256 background tiles (8x8 pixel)  |
 | Map  | Unlimited tiles  |
 | Sound  | Defaults to 4 channels  |
-| Code  | Unlimited Python 3.x script  |
+| Code  | Unlimited Python>=3.7 script  |
 | Memory  | No memory mapping  |
 | Bankswitching  | Unlimited banks  |
 
