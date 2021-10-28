@@ -1,5 +1,5 @@
 # sfx
-_This function depends on sound effects (sfx) provided in assets/sfx filepath._
+🔊 _This function depends on sound effects provided in assets/sfx filepath._
 
 `sfx id [note](Not supported) [duration=0] [channel=0] [volume=15] [speed=0](Not supported)`
 
