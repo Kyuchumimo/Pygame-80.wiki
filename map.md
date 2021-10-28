@@ -1,4 +1,7 @@
 # map
+🖻 _This function depends on tilesets provided in assets/map filepath._  
+🗎 _This function depends on Comma Separated Values (CSV) files provided in assets/map filepath._
+
 `map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]`
 
 ## Parameters
@@ -7,7 +10,7 @@
 * **sx, sy** : The screen coordinates where drawing of the map section will start.
 * **colorkey** : index (or array of indexes 0.80.0) of the color that will be used as transparent color. Not setting this parameter will make the map opaque.
 * **scale** : Map scaling.
-* **remap**: An optional exec() function called before every tile is drawn. Using this callback function you can show or hide tiles or create tile animations during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
+* **remap**: An optional exec() function called before every tile is drawn. Using this callback function you can show or hide tiles or create tile animations during the map rendering stage: `"PPU[(PPU == tile)] = tile"`
 
 ## Description
 The map consists of cells of 8x8 pixels, each of which can be filled with a tile using a map editor.
