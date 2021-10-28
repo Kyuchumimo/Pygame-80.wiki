@@ -1,4 +1,5 @@
 # spr
+🧩 _This function depends on `numpy` library._  
 🖻 _This function depends on tilesets provided in assets/map filepath._  
 🖻 _This function depends on spritesheets provided in assets/spr filepath._
 
