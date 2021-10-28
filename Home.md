@@ -1,6 +1,6 @@
 |  | Specifications |
 | ------------- | ------------- |
-| Resolution  | Defaults to 240x136 pixel display  |
+| Resolution  | Defaults to 240x136 pixel, windowed scaled mode display  |
 | Color  | Unlimited color palette (chosen from 24-bit colorspace) |
 | Input  | 1 gamepad with 8 buttons / mouse / keyboard  |
 | Sprites  | Defaults to 256 foreground sprites and 256 background tiles (8x8 pixel)  |
