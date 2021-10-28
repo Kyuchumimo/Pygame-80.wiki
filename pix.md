@@ -1,5 +1,5 @@
 # pix
-_This function depends on NumPy library._
+🧩 _This function depends on NumPy library._
 
 `pix x y color` Draw a pixel in the specified color
 
