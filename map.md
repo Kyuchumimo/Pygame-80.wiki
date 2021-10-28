@@ -1,4 +1,5 @@
 # map
+🧩 _This function depends on `numpy` module._  
 🖻 _This function depends on tilesets provided in assets/map filepath._  
 🗎 _This function depends on Comma Separated Values (CSV) files provided in assets/map filepath._
 
