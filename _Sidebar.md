@@ -11,7 +11,7 @@
 * [font](https://github.com/Kyuchumimo/Pygame-80/wiki/font)  
 * [key](https://github.com/Kyuchumimo/Pygame-80/wiki/key)  
 * [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
-* map  
+* [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map)  
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
 * [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
 * pmem
