@@ -1,5 +1,5 @@
 # btn
-_This function by default only supports 1P ID input_
+🕹️ _This function by default only supports 1P ID input_
 
 `btn [id] -> pressed`
 
