@@ -1,4 +1,4 @@
-[map](https://github.com/nesbox/TIC-80/wiki/map) function provides Pygame tile mapping capabilities similar to TIC-80.
+[map](https://github.com/Kyuchumimo/Pygame-80/wiki/map) function provides Pygame tile mapping capabilities similar to TIC-80.
 
 ### Requirements to provide
 * A 128x128 Bitmap in .bmp format
