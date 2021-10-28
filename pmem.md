@@ -1,4 +1,8 @@
 # pmem
+🧩 _This function depends on `os` Python 3.x built-in module._  
+🧩 _This function depends on `sys` Python 3.x built-in module._  
+🧩 _This function depends on `json` Python 3.x built-in module._  
+
 `pmem index -> val` Retrieve data from persistent memory file
 
 `pmem index val -> val` Save data to persistent memory file
