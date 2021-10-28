@@ -1,5 +1,5 @@
 # exit
-🧩 _This function depends on sys Python 3.x built-in module._
+🧩 _This function depends on `sys` Python 3.x built-in module._
 
 `exit`
 
