@@ -37,3 +37,35 @@ print(string,(240-width)//2,(136-6)//2)
 while True:
 
 #####################################
+```
+```py
+#Prints text where x is the center of text.
+def printc(s,x,y,c=15):
+    w=print(s,0,-8)
+    print(s,x-(w/2),y,c)
+```
+## Example 2
+![](https://user-images.githubusercontent.com/74131798/139372977-87fd9c78-a04f-44e8-acb7-35919fc687f1.gif)
+```py
+#####################################
+
+db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e], [0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
+# title:  Fixed width demo
+# author: PaulR, edited by Kyuchumimo
+# desc:   Show effect of fixed width flag
+# script: Python
+
+while True:
+    cls(db16[0])
+    print('FIXED',0,0,db16[15],True)
+    print('FIXED',0,8,db16[15],False)
+    print('width',0,32,db16[15],True)
+    print('width',0,40,db16[15],False)
+    for i in range(0,31,6):
+        line(i,0,i,6,db16[8])
+        line(i,8,i,16,db16[9])
+        line(i,32,i,40,db16[8])
+        line(i,40,i,48,db16[9])
+
+#####################################
+```
