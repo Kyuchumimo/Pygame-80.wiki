@@ -12,7 +12,7 @@ This function allows you to read the status of one of the buttons attached to TI
 ## Input Example:
 The following example displays the state of all controllers through checking `btnp`:
 
-![](https://user-images.githubusercontent.com/74131798/139356235-dbf5f3cc-0b3d-4c6f-b4b2-39b350e95d35.gif)
+![](https://user-images.githubusercontent.com/74131798/139356865-ea627d4a-962f-46b0-860a-e9b0b7af8485.gif)
 ```py
 #####################################
 
