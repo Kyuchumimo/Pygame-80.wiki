@@ -18,7 +18,7 @@ val : when the function is call with only an index parameter, it returns the cur
 This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/139350762-f97fa94d-b140-4052-89c5-cdbf5df60d39.gif)
+![](https://user-images.githubusercontent.com/74131798/139365907-68b1033b-f36a-422e-ab91-7544ba693d25.gif)
 ```py
 #####################################
 
