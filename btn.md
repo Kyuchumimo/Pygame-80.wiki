@@ -9,32 +9,40 @@
 * **pressed** : button is pressed (true/false)
 ## Description
 This function allows you to read the status of one of the buttons attached to TIC. The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was just pressed, use btnp instead.
-## Old example courtesy of Rain_Effect:
-![](https://user-images.githubusercontent.com/74131798/137249108-a2717350-d51c-4174-a112-aba7e2918b79.gif)
+## Input Example:
+The following example displays the state of all controllers through checking `btnp`:
+
+![](https://user-images.githubusercontent.com/74131798/139356235-dbf5f3cc-0b3d-4c6f-b4b2-39b350e95d35.gif)
 ```py
 #####################################
 
-db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
+sw16=[[0x1a,0x1c,0x2c], [0x5d,0x27,0x5d], [0xb1,0x3e,0x53], [0xef,0x7d,0x57], [0xff,0xcd,0x75], [0xa7,0xf0,0x70], [0x38,0xb7,0x64], [0x25,0x71,0x79], [0x29,0x36,0x6f], [0x3b,0x5d,0xc9], [0x41,0xa6,0xf6], [0x73,0xef,0xf7], [0xf4,0xf4,0xf4], [0x94,0xb0,0xc2], [0x56,0x6c,0x86], [0x33,0x3c,0x57]]
 #Key Test Project
-#By Rain_Effect, edited by Kyuchumimo
-x=70
-y=25
-btnLabel=["Up","Down","Left","Right","Btn A","Btn B"]
-while True:
-    cls(db16[0])
+#By Rain_Effect,pixelbath, edited by Kyuchumimo
+ox=70
+oy=15
+btnLabel=["Up","Down","Left","Right","Btn A","Btn B","Btn X","Btn Y"]
 
-    print("Key Test Project",x,y)
-    print("Btn",x,y+15,db16[2])
-    print("1P",x+50,y+15,db16[2])
+def printBtnLabels(x, y, headingText):
+    print(headingText,x,y,sw16[8])
+    for i in range(1,9):
+        print(btnLabel[i-1],x,y+i*10,sw16[12])
 
-    for i in range(1,7):
-        print(btnLabel[i-1],x,y+(i+1)*10+5)
-
-    # gamepad 1
-        if btn(i-1):
-            print("On",x+50,y+(i+1)*10+5,db16[11])
+def printInputState(x, y, headingText, startIdx):
+    print(headingText,x,y,sw16[8])
+    for i in range(1,9):
+        if btn(i-1+startIdx):
+            print("On",x,y+i*10,sw16[6])
         else:
-            print("Off",x+47,y+(i+1)*10+5,db16[6])
+            print("Off",x-3,y+i*10,sw16[1])
+
+while True:
+    cls(sw16[0])
+
+    print("Key Test Project",ox,oy,sw16[12])
+
+    printBtnLabels(ox-30, oy+15, "Btn")
+    printInputState(ox+20, oy+15, "1P", 0)
 
 #####################################
 ```
