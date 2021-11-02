@@ -1,5 +1,5 @@
 # print
-🐢 _This function works, but it can cause slowdowns with excessive use. Needs optimizations_
+🐢 _This function works, but it can cause slowdowns with an excessive use. Needs optimizations_
 
 `print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
