@@ -84,7 +84,7 @@ db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e], [0
 msg="FNORD                      "
 t=0
 while True:
-    screen.fill([0,0,0])
+    cls()
     c=1
     for x in range(0,30):
         for y in range(0,17):
