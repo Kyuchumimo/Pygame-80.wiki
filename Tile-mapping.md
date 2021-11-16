@@ -8,7 +8,7 @@
 > .csv files must be saved in numerical order starting with 0.csv, then 1.csv and so on within an assets/map path
 
 The map function currently depends on at least the following 2D arrays:
- * VRAM is a deepcopy 2D array of a provided .csv file, it is used for tile placement and check for collisions. This 2D array is writable
+ * nametable is a 2D array of a provided .csv file, it is used for tile placement and check for collisions. This 2D array is writable
  * PPU is a deepcopy of VRAM, it is used to change the way the tiles are displayed on the screen, for example, to animate tiles. This 2D array is volatile
 
 One way to make tilemaps is with the use of external tools such as Tiled, then export the tilemap to a .csv file
