@@ -32,12 +32,12 @@ db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x
 # (sprite id#1)
 for x in range(0,31):
     for y in range(0,31):
-	mset(x,y,1)
+    mset(x,y,1)
 
 while True:
     cls(db16[13])
-	# draw a 12x10 section of the map to screen pos (0,0)
-	map(5,5,12,10,0,0)
+    # draw a 12x10 section of the map to screen pos (0,0)
+    map(5,5,12,10,0,0)
 
 #####################################
 ```
