@@ -1,6 +1,4 @@
 # print
-🐢 _This function works, but it can cause slowdowns with an excessive use. Needs optimizations_
-
 `print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
 ## Parameters
@@ -70,4 +68,28 @@ while True:
         line(i,40,i,48,db16[9])
 
 #####################################
+```
+## Example 3
+???
+```py
+import math
+db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e], [0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
+# title:  print demo
+# author: Filippo, edited by Kyuchumimo
+# desc:   print matrix
+# script: python
+# input:  gamepad
+# pal:00000000ff0000e50000cc0000b200009900007f00006600004c00003300001900000000b2ffb2ccffcce5ffe5ffffff
+
+msg="FNORD                      "
+t=0
+while True:
+    screen.fill([0,0,0])
+    c=1
+    for x in range(0,30):
+        for y in range(0,17):
+            c=(c+1)%len(msg)
+            l=(c-math.floor(t))%len(msg)
+            print(msg[l:l+1],x*8,y*8,db16[y%12],False,1)
+    t=t+0.15
 ```
