@@ -28,7 +28,7 @@ db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x
 # title:  map() example
 # author: Paul59, edited by Kyuchumimo
 
-# fill some of the map with the top left quarter of a sprite
+# fill some of the map with the top left quarter of Ticsy's sprite
 # (sprite id#1)
 for x in range(0,31):
     for y in range(0,31):
