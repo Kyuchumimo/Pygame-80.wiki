@@ -99,7 +99,7 @@ while True:
 ```
 ## Example 4
 ![](https://user-images.githubusercontent.com/74131798/141991717-5bf07558-709b-4a59-b412-8f44ad741686.gif)
-```
+```py
 #####################################
 
 import math
