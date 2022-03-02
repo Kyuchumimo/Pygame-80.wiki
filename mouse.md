@@ -2,6 +2,8 @@
 
 ⚠️ _This function returns a tuple, so it must be unpacked to use it, otherwise it will return an error_
 
+`mouse -> x y left middle right scrollx scrolly`
+
 ## Returns
 * **x y** : coordinates of the mouse pointer
 * **left** : left button is down (true/false)
