@@ -4,6 +4,7 @@
 ***
 **All API functions**  
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn) & btnp  
+* [clip](https://github.com/Kyuchumimo/Pygame-80/wiki/clip)  
 * [cls](https://github.com/Kyuchumimo/Pygame-80/wiki/cls)  
 * [circ](https://github.com/Kyuchumimo/Pygame-80/wiki/circ) & [circb](https://github.com/Kyuchumimo/Pygame-80/wiki/circb)  
 * [elli](https://github.com/Kyuchumimo/Pygame-80/wiki/elli) & [ellib](https://github.com/Kyuchumimo/Pygame-80/wiki/ellib)  
