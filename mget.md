@@ -11,5 +11,5 @@
 This function returns the tile at the specified TILEMAP coordinates, the top left cell of the tilemap being (0, 0).
 
 ### Related
-* map
+* [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map)
 * [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)
