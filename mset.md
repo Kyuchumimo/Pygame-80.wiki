@@ -10,5 +10,5 @@ This function will change the tile at the specified TILEMAP coordinates. By defa
 
 ### Related
 
-* map
+* [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map)
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget)
