@@ -15,7 +15,7 @@
 * [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map)  
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
 * [mouse](https://github.com/Kyuchumimo/Pygame-80/wiki/mouse)
-* music  
+* [music](https://github.com/Kyuchumimo/Pygame-80/wiki/music)  
 * [pix](https://github.com/Kyuchumimo/Pygame-80/wiki/pix)  
 * [pmem](https://github.com/Kyuchumimo/Pygame-80/wiki/pmem)
 * [print](https://github.com/Kyuchumimo/Pygame-80/wiki/print)  
