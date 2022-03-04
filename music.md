@@ -1,5 +1,6 @@
 # music
 
+⚠️ _This function does not work at the moment, please do not use it, otherwise it will return an error._  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
 `music [track=-1] [frame=-1] [row=-1](Not supported) [loop=true] [sustain=false](Not supported) [tempo=-1](Not supported) [speed=-1](Not supported)`
