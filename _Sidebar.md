@@ -20,6 +20,7 @@
 * [pmem](https://github.com/Kyuchumimo/Pygame-80/wiki/pmem)
 * [print](https://github.com/Kyuchumimo/Pygame-80/wiki/print)  
 * [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) & [rectb](https://github.com/Kyuchumimo/Pygame-80/wiki/rectb)  
+* [reset](https://github.com/Kyuchumimo/Pygame-80/wiki/reset)  
 * [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
 * [spr](https://github.com/Kyuchumimo/Pygame-80/wiki/spr)  
 * sync  
