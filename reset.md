@@ -1,7 +1,5 @@
 # reset
 
-⚠️ This function works only once, if used twice it will return a permission denied error.
-
 `reset`
 
 Resets the program.
