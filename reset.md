@@ -15,7 +15,7 @@ See also:
 ```py
 #####################################
 
-# title:  reset API Command Demo (Lua)
+# title:  reset API Command Demo (Python)
 # author: StinkerB06, edited by Kyuchumimo
 t=0
 while True:
