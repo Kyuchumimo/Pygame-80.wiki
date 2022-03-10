@@ -2,7 +2,7 @@
 
 🎵 _This function depends on music modules provided in assets/music filepath._
 
-`music [track=-1] [frame=0] [row=0] [loop=true] [sustain=false](Not supported) [tempo=-1](Not supported) [speed=-1](Not supported)`
+`music [track=-1] [frame=0] [row=0] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1][NOT SUPPORTED] [speed=-1][NOT SUPPORTED]`
 
 ...or to stop the music:
 
@@ -12,8 +12,8 @@
 * **track** : the id of the track to play (0..7)
 * **frame** : the index of the frame to play from (0..15)
 * **row** : the index of the row to play from (0..63)
-* **loop** : loop music (true) or play it once (false)
-* ~~**sustain** : sustain notes after the end of each frame or stop them (true/false)~~
+* **loop** : loop music (True) or play it once (False)
+* ~~**sustain** : sustain notes after the end of each frame or stop them (True/False)~~
 * ~~**tempo** : play track with the specified tempo~~
 * ~~**speed** : play track with the specified speed~~
 
