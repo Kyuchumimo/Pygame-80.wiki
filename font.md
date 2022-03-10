@@ -1,7 +1,7 @@
 # font
 🖻 _This function depends on spritesheets provided in assets/spr filepath._
 
-`font text, x, y, [colorkey], [char width], [char height], [fixed=false], [scale=1]`
+`font text, x, y, [colorkey], [char width], [char height], [fixed=False], [scale=1]`
 
 ## Parameters
 
@@ -11,7 +11,7 @@
 * **colorkey** : the RGB list or HEX color of the color that will be used as transparent color. Not setting this parameter will make the font opaque.
 * **char width** : distance between start of each character, in pixels
 * **char height** : distance vertically between start of each character, in pixels, when printing multi-line text.
-* **fixed** : indicates whether the font is fixed width (defaults to false ie variable width)
+* **fixed** : indicates whether the font is fixed width (defaults to False ie variable width)
 * **scale** : font scaling (defaults to 1)
 
 ## Description
