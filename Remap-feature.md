@@ -1,4 +1,4 @@
-Similar to the remap functionality within the TIC-80 map function,remap in Pygame-80 is intermediary code that can be executed within map to perform code before `map` draws on screen. and thus change the way the tiles are displayed on the pygame screen.
+Similar to the remap parameter within the TIC-80 map function,remap in Pygame-80 is intermediary code that can be executed within map to perform code before `map` draws on screen. and thus change the way the tiles are displayed on the pygame screen.
 
 remap in Pygame-80 is designed to manipulate the 2D array called PPU, which is responsible for drawing the current tilemap.
 
