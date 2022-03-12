@@ -1,6 +1,6 @@
 **Useful techniques**
 * [Tile mapping](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-mapping)
-* [Remap-feature](https://github.com/Kyuchumimo/Pygame-80/wiki/Remap-feature)  
+* [Remap feature](https://github.com/Kyuchumimo/Pygame-80/wiki/Remap-feature)  
 ***
 **All API functions**  
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn) & btnp  
