@@ -1,7 +1,7 @@
 # sfx
 🔊 _This function depends on sound effects provided in assets/sfx filepath._
 
-`sfx id [note=40][NOT SUPPORTED] [duration=0] [channel=0] [volume=15] [speed=0][NOT SUPPORTED]`
+`sfx id [note][NOT SUPPORTED] [duration=0] [channel=0] [volume=15] [speed=0][NOT SUPPORTED]`
 
 ...or to stop playing:
 
