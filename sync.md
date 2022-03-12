@@ -14,7 +14,7 @@ map     = 1<<2 -- 4
 `0` - will switch all the sections
 `1 | 2 | 4` - will switch only `TILES`, `SPRITES` and `MAP` sections, for example
 
-* **bank** : memory bank (0..7)
+* **bank** : memory bank (0..n)
 * **tocart** : `true` - save memory from runtime to bank/cartridge, `false` - load data from bank/cartridge to runtime.
 
 ## Description
