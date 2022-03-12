@@ -24,7 +24,7 @@
 * [reset](https://github.com/Kyuchumimo/Pygame-80/wiki/reset)  
 * [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
 * [spr](https://github.com/Kyuchumimo/Pygame-80/wiki/spr)  
-* sync  
+* [sync](https://github.com/Kyuchumimo/Pygame-80/wiki/sync)  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
 * [tstamp](https://github.com/Kyuchumimo/Pygame-80/wiki/tstamp)
