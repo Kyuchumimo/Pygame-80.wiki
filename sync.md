@@ -6,9 +6,9 @@ To switch between banks, `sync` can be used to either load contents from a memor
 ## Parameters
 * **mask** : mask of sections you want to switch:
 ```py
-tiles   = 1<<0 -- 1
-sprites = 1<<1 -- 2
-map     = 1<<2 -- 4
+tiles   = 1<<0 # 1
+sprites = 1<<1 # 2
+map     = 1<<2 # 4
 ```
 
 `0` - will switch all the sections
