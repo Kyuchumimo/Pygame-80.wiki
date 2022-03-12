@@ -17,7 +17,6 @@ Pygame-80 needs sys.argv[1] to execute code inside the library and save progress
 `> python3 pygame80.py yourgame.py`
 
 ## Limitations
-* Since the `sync` function is not available at the moment, Pygame-80 will always access all needed assets from 0 for the `font`, `map` and `spr` functions.
 * Pygame-80 does not come integrated with editors, so external programs must be used.
 Some of the recommended free and crossplatform programs for the development of the assets are the following:  
 **Code**: [Thonny](https://thonny.org) (Windows, Mac and Linux)  
