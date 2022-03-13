@@ -54,6 +54,7 @@ while True:
 #####################################
 ```
 ## Example
+![mouse0](https://user-images.githubusercontent.com/74131798/158041200-f2f8cfab-c612-469a-b7c1-31485c9e1e14.gif)
 ```py
 #####################################
 
