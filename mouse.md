@@ -81,6 +81,7 @@ while True:
 #####################################
 ```
 ## Example
+![mouse1](https://user-images.githubusercontent.com/74131798/158039788-59f5cbf1-0ae6-4fb8-b14e-8aa6295e548b.gif)
 ```py
 #####################################
 
