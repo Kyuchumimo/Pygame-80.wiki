@@ -1,5 +1,6 @@
 # music
 
+⚠️ _This function contains default values in one or more parameters different from the source, but for practical purposes, they do not affect its functionality. It will be fixed as soon as possible._  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
 `music [track=-1] [frame=0] [row=0] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1][NOT SUPPORTED] [speed=-1][NOT SUPPORTED]`
@@ -10,7 +11,7 @@
 
 ## Parameters
 * **track** : the id of the track to play (0..7)
-* **frame** : the index of the frame to play from (0..15)
+* **frame** : the index of the frame to play from (0..254)
 * **row** : the index of the row to play from (0..63)
 * **loop** : loop music (True) or play it once (False)
 * ~~**sustain** : sustain notes after the end of each frame or stop them (True/False)~~
