@@ -15,7 +15,7 @@
 val : when the function is call with only an index parameter, it returns the current value saved in that memory slot.
 
 ## Description
-This function allows you to save and retrieve data in one of 256 individual 32-bit slots. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).
+This function allows you to save and retrieve data in one of 256 individual 32-bit slots available in the persistent memory file. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).
 
 ## Example
 ![](https://user-images.githubusercontent.com/74131798/139365907-68b1033b-f36a-422e-ab91-7544ba693d25.gif)
