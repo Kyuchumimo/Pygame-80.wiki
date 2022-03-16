@@ -4,7 +4,7 @@
 * SCN feature
 ***
 **All API functions**  
-* [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn) & btnp(https://github.com/Kyuchumimo/Pygame-80/wiki/btnp)  
+* [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn) & [btnp](https://github.com/Kyuchumimo/Pygame-80/wiki/btnp)  
 * [clip](https://github.com/Kyuchumimo/Pygame-80/wiki/clip)  
 * [cls](https://github.com/Kyuchumimo/Pygame-80/wiki/cls)  
 * [circ](https://github.com/Kyuchumimo/Pygame-80/wiki/circ) & [circb](https://github.com/Kyuchumimo/Pygame-80/wiki/circb)  
