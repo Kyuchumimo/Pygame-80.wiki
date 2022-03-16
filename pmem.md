@@ -29,7 +29,7 @@ pmem(0,pmem(0)+1)
 
 while True:
     cls()
-    print("Started {} times".format(pmem(0)));
+    print("Started " + str(pmem(0)) + " times");
 
 #####################################
 ```
