@@ -13,4 +13,4 @@
 
 ## Description
 
-This function returns *True* if the given key is pressed but wasn't pressed in the previous frame.
+This function returns `True` if the given key is pressed but wasn't pressed in the previous frame.
