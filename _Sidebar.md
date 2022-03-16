@@ -11,7 +11,7 @@
 * [elli](https://github.com/Kyuchumimo/Pygame-80/wiki/elli) & [ellib](https://github.com/Kyuchumimo/Pygame-80/wiki/ellib)  
 * [exit](https://github.com/Kyuchumimo/Pygame-80/wiki/exit)  
 * [font](https://github.com/Kyuchumimo/Pygame-80/wiki/font)  
-* [key](https://github.com/Kyuchumimo/Pygame-80/wiki/key) & keyp  
+* [key](https://github.com/Kyuchumimo/Pygame-80/wiki/key) & [keyp](https://github.com/Kyuchumimo/Pygame-80/wiki/keyp)  
 * [line](https://github.com/Kyuchumimo/Pygame-80/wiki/line)  
 * [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map)  
 * [mget](https://github.com/Kyuchumimo/Pygame-80/wiki/mget) & [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)  
