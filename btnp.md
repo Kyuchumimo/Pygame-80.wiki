@@ -3,7 +3,7 @@
 `btnp [[id, [hold][NOT SUPPORTED], [period][NOT SUPPORTED] ] -> pressed`
 
 ## Parameters
-* **id** : the id (0..31) of the button we wish to interrogate - see the [key map](key-map) for reference
+* **id** : the id (0..7) of the button we wish to interrogate
 * ~~**hold** : the time (in ticks) the button must be pressed before re-checking~~
 * ~~**period** : the amount of time (in ticks) after **hold** before this function will return `true` again.~~
 
