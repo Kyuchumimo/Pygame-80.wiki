@@ -1,14 +1,14 @@
 |  | Specifications |
 | ------------- | ------------- |
-| Resolution  | Defaults to 240x136 pixel, windowed scaled mode display  |
-| Color  | Unlimited color palette (chosen from 24-bit colorspace) |
+| Resolution  | Customizable display, Defaults to 240x136 pixel display - windowed scaled mode display  |
+| Color  | Customizable color palette (chosen from 24-bit colorspace) |
 | Input  | 1 gamepad with 8 buttons / mouse / keyboard  |
 | Sprites  | Defaults to 256 foreground sprites and 256 background tiles (8x8 pixel)  |
-| Map  | Unlimited tiles  |
-| Sound  | Defaults to 4 channels  |
-| Code  | Unlimited Python>=3.7 script  |
+| Map  | Customizable tiles  |
+| Sound  | Customizable channels, Defaults to 4 channels  |
+| Code  | Customizable Python3 script size  |
 | Memory  | No memory mapping  |
-| Bankswitching  | Unlimited banks  |
+| Bankswitching  | Customizable banks  |
 
 ## Running your game
 Pygame-80 uses a command line argument approach to offer an experience as close to TIC-80.
