@@ -35,7 +35,7 @@ while True:
 
 #####################################
 ```
-## Read a pixel's color
+### Read a pixel's color
 ![](https://user-images.githubusercontent.com/74131798/137262148-ef3b29e0-9a1e-4d30-8058-47c3316514e4.gif)
 ```py
 #####################################
