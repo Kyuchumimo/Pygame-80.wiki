@@ -28,5 +28,5 @@
 * textri  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
-* [tstamp](https://github.com/Kyuchumimo/Pygame-80/wiki/tstamp)
 * [tri](https://github.com/Kyuchumimo/Pygame-80/wiki/tri) & [trib](https://github.com/Kyuchumimo/Pygame-80/wiki/trib)  
+* [tstamp](https://github.com/Kyuchumimo/Pygame-80/wiki/tstamp)
