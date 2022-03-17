@@ -25,7 +25,7 @@
 * [sfx](https://github.com/Kyuchumimo/Pygame-80/wiki/sfx)  
 * [spr](https://github.com/Kyuchumimo/Pygame-80/wiki/spr)  
 * [sync](https://github.com/Kyuchumimo/Pygame-80/wiki/sync)  
-* textri  
+* [textri](https://github.com/Kyuchumimo/Pygame-80/wiki/textri)  
 * [time](https://github.com/Kyuchumimo/Pygame-80/wiki/time)  
 * [trace](https://github.com/Kyuchumimo/Pygame-80/wiki/trace)  
 * [tri](https://github.com/Kyuchumimo/Pygame-80/wiki/tri) & [trib](https://github.com/Kyuchumimo/Pygame-80/wiki/trib)  
