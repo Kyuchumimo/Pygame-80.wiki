@@ -17,7 +17,7 @@ This function returns the number of _milliseconds_ elapsed since the game began 
 while True:
     cls()
     #Show rising time
-    print('Seconds elapsed: {}'.format(time()/1000))  
+    print('Seconds elapsed: ' + str(time()/1000))  
  
     #Blink warning
     if(time()%500>250):
