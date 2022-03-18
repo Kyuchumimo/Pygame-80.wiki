@@ -8,7 +8,12 @@
 * **color** : the index of the color in the palette that will be used to color the rectangle's border.
 
 ## Description
-This function draws a one pixel thick rectangle border at the position requested. If you need to fill the rectangle with a color, see [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) instead.
+
+This function draws a one pixel thick rectangle border.
+
+See also:
+
+-  [rect](https://github.com/Kyuchumimo/Pygame-80/wiki/rect) - draws a filled rectangle
 
 ## Example
 ![](https://user-images.githubusercontent.com/74131798/137576939-6923e33d-08db-4d47-9a18-ec0319d0429e.gif)
