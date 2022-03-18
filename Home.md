@@ -1,7 +1,7 @@
 |  | Specifications |
 | ------------- | ------------- |
 | Resolution  | Customizable display, Defaults to 240x136 pixel display - windowed scaled mode display  |
-| Color  | Customizable color palette (chosen from 24-bit colorspace) |
+| Color  | Customizable color palette (chosen from 24-bit colorspace), Defaults to Sweetie 16  |
 | Input  | 1 gamepad with 8 buttons / mouse / keyboard  |
 | Sprites  | Defaults to 256 foreground sprites and 256 background tiles (8x8 pixel)  |
 | Map  | Customizable tiles  |
