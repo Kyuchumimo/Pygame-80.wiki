@@ -10,7 +10,7 @@ _This function depends on time Python 3.x built-in module._
 This function returns the number of _seconds_ elapsed since January 1st, 1970. This can be quite useful for creating persistent games which evolve over time between plays.
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/137442895-ba21cadb-70b3-4564-a529-8438ad725e67.gif)
+![](https://user-images.githubusercontent.com/74131798/159034918-89130d23-3ef7-4f43-bc79-0872c433f09c.gif)
 ```py
 #####################################
 
