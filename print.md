@@ -70,7 +70,7 @@ while True:
 #####################################
 ```
 ## Example 3
-![](https://user-images.githubusercontent.com/74131798/141985723-b5bad6ef-db3d-4bad-bdb3-d7dd5ae69394.gif)
+![](https://user-images.githubusercontent.com/74131798/158954339-46a4519d-2d03-4266-b38e-cee854b4e9c4.gif)
 ```py
 #####################################
 
