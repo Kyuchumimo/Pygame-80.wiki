@@ -53,7 +53,7 @@ while True:
         t=0
         for x in range(0,240,2):                        #every 2 pixel in width
             for y in range(0,136,2):                    #every 2 pixel in height
-                c=list(TIC["PALETTE"]).index(pix(x,y))  #take color
+                c=TIC["PALETTE"].index(pix(x,y))  #take color
                 c=(c+1)%15                              #change it
                 pix(x,y,c)                              #put it back
     t=t+1
