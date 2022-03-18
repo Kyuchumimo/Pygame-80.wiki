@@ -18,7 +18,7 @@
 ## Description
 Draws the sprite number **index** at the **x** and **y** coordinate.
 
-You can specify a **colorkey** in a RGB list or HEX color value which will be used as the transparent color or use a value of -1 for an opaque sprite.
+You can specify a **colorkey** in the palette which will be used as the transparent color or use a value of -1 for an opaque sprite.
 
 The sprite can be **scaled** up by a desired factor. For example, a scale factor of 2 means an 8x8 pixel sprite is drawn to a 16x16 area of the screen.
 
