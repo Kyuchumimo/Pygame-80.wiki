@@ -46,7 +46,7 @@ t=0
 #Draw some background
 cls(0)
 for i in range(0,16):
-    rect(9*i,6*i,6*i,3*i,db16[i])
+    rect(9*i,6*i,6*i,3*i,i)
 
 while True:
     if(t>12): #wait some time
