@@ -18,7 +18,7 @@
 This function allows you to save and retrieve data in one of 256 individual 32-bit slots available in the file's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).
 
 ## Example
-![](https://user-images.githubusercontent.com/74131798/139365907-68b1033b-f36a-422e-ab91-7544ba693d25.gif)
+![](https://user-images.githubusercontent.com/74131798/158958558-96495116-9668-4f19-a2ee-f20a4c579bef.gif)
 ```py
 #####################################
 
