@@ -4,7 +4,7 @@
 ## Parameters
 * **x, y** : the coordinates of the circle's center
 * **radius** : the radius of the circle in pixels
-* **color**: the RGB list or HEX color of the desired color
+* **color**: the index of the desired color in the current palette
 
 ## Description
 This function draws a filled circle of the desired **radius** and **color** with its center at **x**, **y**.
