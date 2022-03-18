@@ -8,7 +8,7 @@
 ## Parameters
 * **id** : index of the sprite (0..511)
 * **x, y** : screen coordinates of top left corner of sprite.
-* **colorkey** : RGB list or HEX color in the sprite that will be used as transparent color. Use -1 if you want an opaque sprite.
+* **colorkey** : index of the color in the sprite that will be used as transparent color. Use -1 if you want an opaque sprite.
 * **scale** : scale factor applied to sprite.
 * **flip** : flip the sprite vertically or horizontally or both.
 * **rotate** : rotate the sprite by 0, 90, 180 or 270 degrees.
