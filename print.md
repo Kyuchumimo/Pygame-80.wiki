@@ -119,7 +119,7 @@ while True:
         TIC["PALETTE"][i][1] = i*5
         TIC["PALETTE"][i][2] = 32+32*math.sin(t/100)
 
-    cls(0)
+    cls()
     for z in range(15,-1,-1):
         y=12*z*math.sin(z/5+t/50)
         w=print(txt,0,-100,z,False,z)
