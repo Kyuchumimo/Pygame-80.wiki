@@ -9,7 +9,7 @@
 * **x, y** : The coordinates of the top left map cell to be drawn.
 * **w, h** : The number of cells to draw horizontally and vertically.
 * **sx, sy** : The screen coordinates where drawing of the map section will start.
-* **colorkey** : index (or array of indexes 0.80.0) of the color that will be used as transparent color. Not setting this parameter will make the map opaque.
+* **colorkey** : index of the color that will be used as transparent color. Not setting this parameter will make the map opaque.
 * **scale** : Map scaling.
 * **remap**: An optional exec() function called before every tile is drawn. Using this callback function you can show or hide tiles or create tile animations during the map rendering stage: `"PPU[(PPU == tile)] = tile"`
 
@@ -24,7 +24,6 @@ The map function’s last parameter is a powerful callback function​ for chang
 ```py
 #####################################
 
-db16=[[0x14,0x0c,0x1c], [0x44,0x24,0x34], [0x30,0x34,0x6d], [0x4e,0x4a,0x4e],[0x85,0x4c,0x30], [0x34,0x65,0x24], [0xd0,0x46,0x48], [0x75,0x71,0x61], [0x59,0x7d,0xce], [0xd2,0x7d,0x2c], [0x85,0x95,0xa1], [0x6d,0xaa,0x2c], [0xd2,0xaa,0x99], [0x6d,0xc2,0xca], [0xda,0xd4,0x5e], [0xde,0xee,0xd6]]
 # title:  map() example
 # author: Paul59, edited by Kyuchumimo
 
@@ -35,7 +34,7 @@ for x in range(0,31):
         mset(x,y,1)
 
 while True:
-    cls(db16[13])
+    cls(13)
     # draw a 12x10 section of the map to screen pos (0,0)
     map(5,5,12,10,0,0)
 
