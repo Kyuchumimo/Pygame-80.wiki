@@ -12,7 +12,7 @@
 * **u2, v2** : the UV coordinates of the second corner
 * **u3, v3** : the UV coordinates of the third corner
 * **use_map** : if False (default), the triangle's texture is read from `SPRITES`.
-* **trans** : the RGB list or HEX color that will be used as transparent
+* **trans** : index of the color that will be used as transparent
 
 ### A note on UV Coordinates
 
