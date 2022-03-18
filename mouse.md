@@ -35,7 +35,7 @@ while True:
     if barx<1: barx=1
     if bary<1: bary=1
 
-    cls(sw16[0])
+    cls(0)
     print('Move Mouse:',10,10,YE)
     print('Position ' + 'x={:03d} y={:03d}'.format(x,y),100,10,WH)
 
