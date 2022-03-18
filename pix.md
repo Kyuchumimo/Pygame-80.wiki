@@ -10,7 +10,7 @@
 * **color** : the index of the palette color to draw
 
 ## Returns
-* **color** : the RGB list at the specified coordinates.
+* **color** : the index (0-n) of the palette color at the specified coordinates.
 
 ## Description
 This function can read or write individual pixel color values. When called with a **color** argument , the pixel at the specified coordinates is set to that color. When called with only **x** **y** arguments, the color of the pixel at the specified coordinates is returned.
@@ -51,11 +51,11 @@ for i in range(0,16):
 while True:
     if(t>12): #wait some time
         t=0
-        for x in range(0,240,2):                        #every 2 pixel in width
-            for y in range(0,136,2):                    #every 2 pixel in height
-                c=TIC["PALETTE"].index(pix(x,y))  #take color
-                c=(c+1)%15                              #change it
-                pix(x,y,c)                              #put it back
+        for x in range(0,240,2):      #every 2 pixel in width
+            for y in range(0,136,2):  #every 2 pixel in height
+                c=pix(x,y)            #take color
+                c=(c+1)%15            #change it
+                pix(x,y,c)            #put it back
     t=t+1
 
 #####################################
