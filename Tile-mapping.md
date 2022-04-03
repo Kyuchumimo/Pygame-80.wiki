@@ -13,4 +13,4 @@ The map function currently depends on at least the following 2D arrays:
 
 One way to make tilemaps is with the use of external tools such as Tiled, then export the tilemap to a .csv file
 
-You can also export map data from TIC-80 to Tiled if you wish through external tools (see [AlRado/TiledMapEditor-TIC-80](https://github.com/AlRado/TiledMapEditor-TIC-80))
+You can also export map data from TIC-80 to Tiled if you wish through external tools (see [Tic-Tiled Map Converter](https://github.com/Skaruts/tic-tiled-map-converter))
