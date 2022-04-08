@@ -1,7 +1,9 @@
 **Useful techniques**
 * [Tile mapping](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-mapping)
 * [Remap feature](https://github.com/Kyuchumimo/Pygame-80/wiki/Remap-feature)  
-* SCN feature
+* SCN/BDR feature  
+* Exporting games  
+
 ***
 **All API functions**  
 * [btn](https://github.com/Kyuchumimo/Pygame-80/wiki/btn) & [btnp](https://github.com/Kyuchumimo/Pygame-80/wiki/btnp)  
