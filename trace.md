@@ -11,7 +11,7 @@
 This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified.
 
 _Tips:_
-1. The Python 3.x concatenation operator is {} (curly bracket)
+1. The Python 3.x concatenation operator is `+` (plus)
 1. Use the console clear command to clear the output from trace
 
 ## Example
