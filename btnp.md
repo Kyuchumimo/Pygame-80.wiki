@@ -1,4 +1,5 @@
 # btnp
+⚠️ _This function does not work, it will be fixed soon_  
 🕹️ _This function by default only supports 1P ID input_
 
 `btnp [[id, [hold][NOT SUPPORTED], [period][NOT SUPPORTED] ] -> pressed`
