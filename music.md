@@ -1,6 +1,6 @@
 # music
 
-⚠️ _This function contains default parameter values differences from the source, but for practical purposes, they do not affect its functionality. It will be fixed as soon as possible._  
+⚠️ _This function contains default parameter values differences from the source, but for practical purposes, they do not affect its functionality. it will be fixed soon_  
 ⚠️ _This function does not work properly in Pygame version 2.0.2 and higher. See: https://github.com/pygame/pygame/issues/3103_  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
