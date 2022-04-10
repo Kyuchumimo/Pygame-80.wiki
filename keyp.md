@@ -1,4 +1,5 @@
 # keyp
+⚠️ _This function does not work, it will be fixed soon_  
 
 `keyp [code [hold[NOT SUPPORTED] period[NOT SUPPORTED]] ] -> pressed`
 
