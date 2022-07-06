@@ -1,5 +1,4 @@
 # btnp
-⚠️ _This function does not work because of how the Pygame.KEYDOWN event works, it will be fixed soon_  
 🕹️ _This function by default only supports 1P ID input_
 
 `btnp [[id, [hold][NOT SUPPORTED], [period][NOT SUPPORTED] ] -> pressed`
