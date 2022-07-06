@@ -1,6 +1,4 @@
 # keyp
-⚠️ _This function does not work because of how the Pygame.KEYDOWN event works, it will be fixed soon_  
-
 `keyp [code [hold[NOT SUPPORTED] period[NOT SUPPORTED]] ] -> pressed`
 
 ## Parameters
