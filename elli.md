@@ -15,8 +15,6 @@ See also:
 
 ## Example
 ```py
-#####################################
-
 # title:  ellipse example
 # author: paul59, edited by Kyuchumimo
 # script: python
@@ -27,7 +25,7 @@ MIN,MAX=8,48
 
 hrad,vrad=16,16
 
-while True:
+def TIC():
 
     if btn(0) and vrad<MAX: vrad=vrad+1
     if btn(1) and vrad>MIN: vrad=vrad-1
@@ -41,6 +39,4 @@ while True:
     #draw outline ellipse
     #swap the horizontal and vertical radii
     ellib(CX,CY,vrad,hrad,GREEN)
-
-#####################################
 ```
