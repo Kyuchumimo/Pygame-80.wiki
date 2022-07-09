@@ -30,7 +30,7 @@ while True:
     
     pygame.display.flip()
 ```
-Pygame comes with a predefined name for save data, but you can change it to any name you wish.
+Pygame comes with a predefined name for save data called `_SAVEDATA`, but you can change it to any name you wish.
 
 ## Limitations
 * Pygame-80 does not come integrated with editors, so external programs must be used.
