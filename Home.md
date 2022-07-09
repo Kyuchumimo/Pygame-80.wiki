@@ -30,6 +30,35 @@ while True:
     
     pygame.display.flip()
 ```
+After making the changes, your code should look like this:
+```py
+t=0
+x=96
+y=24
+
+while True:
+    _KEY = None
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT or pygame.key.get_pressed()[pygame.K_ESCAPE]:
+            pygame.quit()
+            exit()
+        elif event.type == pygame.KEYDOWN:
+            _KEY = pygame.key.name(event.key)
+    
+    _TIC["CLOCK"].tick(60)
+    
+    if btn(0): y=y-1
+    if btn(1): y=y+1
+    if btn(2): x=x-1
+    if btn(3): x=x+1
+    
+    cls(13)
+    spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+    print("HELLO WORLD!",84,84,15,False,3,True)
+    t=t+1
+    
+    pygame.display.flip()
+```
 Pygame comes with a predefined name for save data called `_SAVEDATA`, but you can change it to any name you wish.
 
 ## Limitations
