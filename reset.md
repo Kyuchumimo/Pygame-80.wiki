@@ -15,17 +15,13 @@ See also:
 ## Example
 
 ```py
-#####################################
-
 # title:  reset API Command Demo (Python)
 # author: StinkerB06, edited by Kyuchumimo
 t=0
-while True:
+def TIC():
     if btn(4): reset()
     cls()
     print("Press Z to reset counter.",1,1)
     print(t,1,8)
     t=t+1
-
-#####################################
 ```
