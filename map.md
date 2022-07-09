@@ -22,8 +22,6 @@ The map function’s last parameter is a powerful callback function​ for chang
 
 ## Examples
 ```py
-#####################################
-
 # title:  map() example
 # author: Paul59, edited by Kyuchumimo
 
@@ -33,10 +31,8 @@ for x in range(0,31):
     for y in range(0,31):
         mset(x,y,1)
 
-while True:
+def TIC():
     cls(13)
     # draw a 12x10 section of the map to screen pos (0,0)
     map(5,5,12,10,0,0)
-
-#####################################
 ```
