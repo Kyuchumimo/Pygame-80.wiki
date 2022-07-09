@@ -13,7 +13,7 @@
 ## Running your game
 To run your game you need to insert the code in its corresponding space as shown below:  
 ```py
-# do you usefull stuff here
+# do you useful stuff here
 
 while True:
     _KEY = None
