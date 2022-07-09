@@ -11,13 +11,26 @@
 | Bankswitching  | Customizable banks  |
 
 ## Running your game
-Pygame-80 uses a command line argument approach to offer an experience as close to TIC-80.
+To run your game you need to insert the code in its corresponding space as shown below:  
+```py
+# do you usefull stuff here
 
-Pygame-80 needs sys.argv[1] to execute code inside the library and save progress in an external file with its own name, so to run a game, the command would be the following:  
-**WINDOWS**  
-`>python pygame80.py yourgame`  
-**GNU/LINUX**  
-`~@ python3 pygame80.py yourgame`  
+while True:
+    _KEY = None
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT or pygame.key.get_pressed()[pygame.K_ESCAPE]:
+            pygame.quit()
+            exit()
+        elif event.type == pygame.KEYDOWN:
+            _KEY = pygame.key.name(event.key)
+    
+    _TIC["CLOCK"].tick(60)
+    
+    # do you TIC() stuff here
+    
+    pygame.display.flip()
+```
+Pygame comes with a predefined name for save data, but you can change it to any name you wish.
 
 ## Limitations
 * Pygame-80 does not come integrated with editors, so external programs must be used.
