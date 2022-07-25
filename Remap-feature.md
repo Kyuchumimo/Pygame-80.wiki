@@ -5,4 +5,4 @@ remap in Pygame-80 is designed to manipulate the 2D array called PPU, which is r
 flipping / rotating tiles in Pygame-80 is possible by manipulating the current tileset called ts, however, it can reduce pygame's performance significantly if overused, although in practice it is not very useful, so it is not recommended.
 
 Example (by using numpy's fancy indexing):  
-`map(0+(xm//8),0,30,20,-(xm%8),0,-1,1,'PPU[(PPU == 228) | (PPU == 229) | (PPU == 244) | (PPU == 245)] += int(time.time()/(1/60))%20//5*2')`
+`map(0, 0, 30, 20, 0, 0, -1, 1, 'PPU[(PPU == 228) | (PPU == 229) | (PPU == 244) | (PPU == 245)] += int(time.time()/(1/60))%20//5*2')`
