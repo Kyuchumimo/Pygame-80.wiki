@@ -4,7 +4,7 @@
 ⚠️ _This function does not work properly at all in Microsoft Windows operating system._  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
-`music [track=-1] [frame=0] [row=0] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1] [speed=-1]`
+`music [track=-1] [frame=-1] [row=-1] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1] [speed=-1]`
 
 ...or to stop the music:
 
