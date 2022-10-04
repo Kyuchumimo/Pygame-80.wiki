@@ -5,7 +5,7 @@
 ⚠️ _This function does not work properly at all in Microsoft Windows operating system._  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
-`music [track=-1] [frame=0] [row=0] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1][NOT SUPPORTED] [speed=-1][NOT SUPPORTED]`
+`music [track=-1] [frame=0] [row=0] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1] [speed=-1]`
 
 ...or to stop the music:
 
@@ -17,8 +17,8 @@
 * **row** : the index of the row to play from (0..63)
 * **loop** : loop music (True) or play it once (False)
 * ~~**sustain** : sustain notes after the end of each frame or stop them (True/False)~~
-* ~~**tempo** : play track with the specified tempo~~
-* ~~**speed** : play track with the specified speed~~
+* **tempo** : play track with the specified tempo
+* **speed** : play track with the specified speed
 
 ## Description
 
