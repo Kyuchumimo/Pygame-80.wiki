@@ -1,8 +1,8 @@
 [map](https://github.com/Kyuchumimo/Pygame-80/wiki/map) function provides Pygame tile mapping capabilities similar to TIC-80.
 
 ### Requirements to provide
-* A 128x128 Bitmap in .bmp format
-> .bmp files must be saved in numerical order starting with 0.bmp, then 1.bmp and so on within an assets/map path
+* A 128x128 Bitmap in .png format
+> .png files must be saved in numerical order starting with 0.png, then 1.png and so on within an assets/map path
 
 * A Comma Separated Values file in .csv format
 > .csv files must be saved in numerical order starting with 0.csv, then 1.csv and so on within an assets/map path
