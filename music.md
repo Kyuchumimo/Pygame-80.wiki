@@ -1,7 +1,7 @@
 # music
 
-⚠️ _This function does not work properly in Pygame version 2.0.2 and higher in GNU/Linux based operating system. See: https://github.com/pygame/pygame/issues/3103_  
-⚠️ _This function does not work properly at all in Microsoft Windows operating system._  
+⚠️ _This function requires Pygame version 2.1.3.dev6 for the loop parameter to work correctly._  
+⚠️ _libxmp does not loop the music by itself, so the Bxx command must always be placed in the last frame._  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
 `music [track=-1] [frame=-1] [row=-1] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1] [speed=-1]`
