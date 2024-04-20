@@ -33,7 +33,7 @@ def TIC():
     # ensure we only start the music a single time
     if not musicplaying:
         music(0)
-        musicplaying = true
+        musicplaying = True
 
 #####################################
 ```
