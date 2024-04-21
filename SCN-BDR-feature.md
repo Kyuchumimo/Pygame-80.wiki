@@ -48,7 +48,7 @@ The following example displays all 256 possible shades of gray. This can be done
 
 ```py
 # title:  256 shades of gray
-# author: Marcuss2, fixed by nesbox
+# author: Marcuss2, fixed by nesbox, edited by Kyuchumimo
 # desc:   Showoff of grayscale
 # script: python
 # input:  mouse
