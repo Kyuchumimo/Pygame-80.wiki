@@ -39,6 +39,8 @@ pygame.surfarray.blit_array(_SCREEN, SCN)
 del SCN
 ```
 
+## Examples
+
 ### Example 256 Colors
 The following example displays all 256 possible shades of gray. This can be done with any color.
 
