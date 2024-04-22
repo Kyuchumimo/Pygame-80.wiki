@@ -15,7 +15,7 @@ Then you can use fancy indexing as you wish. Fancy indexing allows you to replac
 * **ROW** : Row
 * **RGB_INDEX** : RGB index ([R, G, B, *A])
 
-**You can use the colon symbol (`:`) to perform slicing on each of the array dimensions.**
+> You can use the colon symbol (`:`) to perform slicing on each of the array dimensions.
 
 Here are some examples of some operations you can do:
 
