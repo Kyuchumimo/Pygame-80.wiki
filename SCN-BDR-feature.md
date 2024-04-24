@@ -1,11 +1,11 @@
-**Disclaimer**: Pygame-80 does not have memory mapping, so **SCN/BDR** is not implemented. However, it is still possible to perform such effects and much more without any problem thanks to the numpy library, it is just a matter of changing the way of programming things, the key is fancy indexing.
+**Disclaimer**: Pygame-80 does not have memory mapping, so **SCN/BDR** is not implemented. However, it is still possible to perform such effects and much more without any problem thanks to the numpy library, it is just a matter of changing the way of programming things.
 
 First, a copy of the _SCREEN surface must be created as a 3D array so that numpy can understand it.:
 ```py
 SCN = pygame.surfarray.pixels3d(_SCREEN)
 ```
 
-Then you can use fancy indexing as you wish. Fancy indexing allows you to replace matching elements and thus perform rows, columns and RGB/A color channels level changes. The 3D array is formed as follows:
+Then you can use fancy indexing, roll or any other numpy function as you wish. The 3D array is formed as follows:
 
 `SCN[COL, ROW, RGB_INDEX]`
 
