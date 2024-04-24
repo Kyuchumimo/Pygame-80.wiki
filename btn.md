@@ -6,8 +6,11 @@
 
 ## Parameters
 * **id** : id (0..7) of the key we want to interrogate
-## Output
-* **pressed** : button is pressed (True/False)
+
+## Returns
+* **is_pressed** : button is pressed (true/false)
+* **GAMEPADS data** : 8-bit value that represents current state of all GAMEPAD button inputs
+
 ## Description
 This function allows you to read the status of one of the buttons attached to TIC. The function returns `True` if the key with the supplied **id** is currently in the pressed state. It remains `True` for as long as the key is held down. If you want to test if a key was just pressed, use [btnp](https://github.com/Kyuchumimo/Pygame-80/wiki/btnp) instead.
 ## Example
