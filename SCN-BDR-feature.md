@@ -41,6 +41,48 @@ del SCN
 
 ## Examples
 
+### Example Glitch
+Glitch effect using numpy.roll:
+
+![SCN-BDR](https://github.com/Kyuchumimo/Pygame-80/assets/74131798/a972a1c8-83bf-49fe-b97e-28ad2ee186b2)
+
+```py
+# 'Change screen offset in every scanline' demo
+# author: Vadim, edited by Kyuchumimo
+
+import random
+
+shake=0
+d=4
+
+def TIC():
+    if btnp()!=0: shake=30
+
+    cls(12)
+    print("PRESS ANY KEY TO GLITCH!",54,64)
+
+    if shake>0:
+        # poke(0x3FF9+1,math.randomint(-d,d))
+        pass # Pygame-80 does not have memory mapping
+        shake=shake-1
+        # if shake==0: memset(0x3FF9,0,2) 
+        pass # Pygame-80 does not have memory mapping.
+        
+        rng = random.randint(-d,d)
+        
+        SCN = pygame.surfarray.pixels3d(_SCREEN)
+        
+        for scnline in range(136):
+            # SCN[COL, ROW, RGB_INDEX]
+            SCN[:,scnline] = np.roll(SCN[:,scnline],random.randint(-d,d),axis=0)
+        
+        for scnline in range(240):
+            SCN[scnline,:] = np.roll(SCN[scnline,:],rng,axis=0)
+
+        pygame.surfarray.blit_array(_SCREEN, SCN)
+        del SCN
+```
+
 ### Example 256 Colors
 The following example displays all 256 possible shades of gray. This can be done with any color.
 
