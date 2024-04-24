@@ -1,7 +1,8 @@
 # btn
 🕹️ _This function by default only supports 1P ID input_
 
-`btn [id] -> pressed`
+* `btn([id]) -> is_pressed`
+* `btn() -> GAMEPADS data`
 
 ## Parameters
 * **id** : id (0..7) of the key we want to interrogate
