@@ -68,5 +68,4 @@ Some of the recommended free and crossplatform programs for the development of t
 **Tilesets / Spritesheets**: [GIMP](https://www.gimp.org/) (Windows, Mac and Linux)  
 **Audio (sfx / music)**: [OpenMPT](https://openmpt.org) (Windows. Mac and Linux (using Wine>=1.8)), [Audacity](https://www.audacityteam.org) (Windows, Mac and Linux)  
 **Tilemaps**: [Tiled](https://www.mapeditor.org) (Windows, Mac and Linux)  
-
 **Video recording / Screenshot**: [Open Broadcaster Software | OBS](https://obsproject.com/) (Windows, Mac and Linux)  
