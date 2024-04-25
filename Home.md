@@ -4,9 +4,9 @@
 | Color  | Customizable color palette (chosen from 24-bit colorspace), Defaults to Sweetie 16  |
 | Input  | 1 gamepad with 8 buttons / mouse / keyboard  |
 | Sprites  | Defaults to 256 foreground sprites and 256 background tiles (8x8 pixel)  |
-| Map  | Customizable tiles  |
+| Map  | Customizable tilemap size  |
 | Sound  | Customizable channels, Defaults to 4 channels  |
-| Code  | Customizable Python3 script size  |
+| Code  | Customizable Python 3 script size  |
 | Memory  | No memory mapping  |
 | Bankswitching  | Customizable banks  |
 
@@ -54,7 +54,7 @@ while True:
     
     cls(13)
     spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
-    print("HELLO WORLD!",84,84,15,False,3,True)
+    print("HELLO WORLD!",84,84)
     t=t+1
     
     pygame.display.update()
