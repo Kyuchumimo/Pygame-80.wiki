@@ -2,7 +2,7 @@
 * [Tile mapping](https://github.com/Kyuchumimo/Pygame-80/wiki/Tile-mapping)
 * [Remap feature](https://github.com/Kyuchumimo/Pygame-80/wiki/Remap-feature)  
 * [SCN/BDR feature](https://github.com/Kyuchumimo/Pygame-80/wiki/SCN-BDR-feature)  
-* Exporting games  
+* [Exporting games](https://github.com/Kyuchumimo/Pygame-80/wiki/Exporting-games)  
 
 ***
 **All API functions**  
