@@ -1,8 +1,5 @@
 ## Native build
-Pygame-80 comes out of the box with the ability to export to an executable with PyInstaller.
-
-PyInstaller:
-https://pyinstaller.org/en/stable/
+Pygame-80 comes out of the box with the ability to export to an executable with [PyInstaller](https://pyinstaller.org/en/stable/).
 
 To install it, simply type `pip3 install pyinstaller` in the terminal of your operating system.
 
@@ -19,5 +16,5 @@ If you need more help with the commands, just type `pyinstaller --help`
 Once the process is finished, your executable will be located inside a new folder called "dist"
 
 ## HTML build
-Although exporting games to browsers is possible with Pygbag, doing so requires heavily modifying the code.
+Although exporting games to browsers is possible with [pygbag](https://github.com/pygame-web/pygbag), doing so requires heavily modifying the code.
 This is intended to be implemented in the future, it requires experimentation.
