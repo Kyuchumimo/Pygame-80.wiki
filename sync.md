@@ -19,4 +19,4 @@ map     = 1<<2 # 4
 
 ## Description
 
-Use `sync()` to restore runtime data from the cartridge.  For example, if you have manipulated the runtime memory (e.g. by using [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)), you can reset the active state by calling `sync(0,0,False)`. This resets the whole of runtime memory to the contents of bank 0.
+Use `sync()` to restore runtime data from the assets.  For example, if you have manipulated the runtime memory (e.g. by using [mset](https://github.com/Kyuchumimo/Pygame-80/wiki/mset)), you can reset the active state by calling `sync(0,0,False)`. This resets the whole of runtime memory to the contents of assets 0.
