@@ -14,6 +14,8 @@ See also:
 * [ellib](https://github.com/kyuchumimo/pygame-80/wiki/ellib) - draw only the boundary of the ellipse
 
 ## Example
+![elli](https://github.com/user-attachments/assets/4821c2bd-ff99-4346-a206-8b7e4ca8a496)
+
 ```py
 # title:  ellipse example
 # author: paul59, edited by Kyuchumimo
