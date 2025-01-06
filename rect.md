@@ -1,5 +1,4 @@
-# rect
-`rect x y w h color`
+* `rect [x] [y] [w] [h] [color]`
 
 ## Parameters
 
