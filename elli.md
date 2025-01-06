@@ -1,4 +1,4 @@
-* `elli x y a b color`
+* `elli [x] [y] [a] [b] [color]`
 
 ## Parameters
 * **x, y** : the coordinates of the ellipse's center
