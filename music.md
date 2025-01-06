@@ -1,13 +1,11 @@
-# music
-
-⚠️ _This function requires pygame 2.1.3.dev6 or higher for the loop with the Bxx command to work. The Bxx command must always be placed in the last pattern_  
+⚠️ _The Bxx command must always be placed in the last pattern_  
 🎵 _This function depends on music modules provided in assets/music filepath._
 
-`music [track=-1] [frame=-1] [row=-1] [loop=True] [sustain=False][NOT SUPPORTED] [tempo=-1] [speed=-1]`
+* `music [track=-1] [frame=-1] [row=-1] [loop=True] [sustain=False[NOT SUPPORTED]] [tempo=-1] [speed=-1]`
 
 ...or to stop the music:
 
-`music`
+* `music`
 
 ## Parameters
 * **track** : the id of the track to play (0..n)
