@@ -1,5 +1,4 @@
-# trib
-`trib x1 y1 x2 y2 x3 y3 color`
+* `trib [x1] [y1] [x2] [y2] [x3] [y3] [color]`
 
 ## Parameters
 * **x1, y1** : the coordinates of the first triangle corner
