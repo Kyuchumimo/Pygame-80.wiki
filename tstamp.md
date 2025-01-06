@@ -1,7 +1,6 @@
-# tstamp
 _This function depends on time Python 3.x built-in module._
 
-`tstamp -> timestamp`
+* `tstamp -> timestamp`
 
 ## Return
 * **timestamp** : the current Unix timestamp in seconds
