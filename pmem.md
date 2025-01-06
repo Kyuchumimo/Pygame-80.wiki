@@ -1,9 +1,8 @@
-# pmem
 🧩 _This function depends on `json` Python 3.x built-in module._  
 
-`pmem index -> val32` Retrieve value from persistent memory file
+* `pmem [index] -> val32` Retrieve value from persistent memory file
 
-`pmem index val32 -> prior_val32` Save new value to persistent memory file, retrieve prior value.
+* `pmem [index] [val32] -> prior_val32` Save new value to persistent memory file, retrieve prior value.
 
 ## Parameters
 * **index** : an index (0..255) into the persistent memory file.
