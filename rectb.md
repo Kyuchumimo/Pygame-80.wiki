@@ -1,5 +1,4 @@
-# rectb
-`rectb x y w h color`
+* `rectb [x] [y] [w] [h] [color]`
 
 ## Parameters
 * **x, y** : coordinates of the top left corner of the rectangle
