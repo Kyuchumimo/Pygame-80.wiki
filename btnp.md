@@ -1,6 +1,6 @@
 🕹️ _This function by default only supports 1P ID input_
 
-* `btnp id hold[NOT SUPPORTED] period[NOT SUPPORTED] -> is_pressed`
+* `btnp [id] [hold[NOT SUPPORTED]] [period[NOT SUPPORTED]] -> is_pressed`
 * `btnp -> GAMEPADS data`
 
 ## Parameters
