@@ -1,4 +1,4 @@
-* `key(code) -> is_pressed`  
+* `key(code) -> pressed`  
 * `key() -> is_any_pressed`  
 
 ## Parameters
