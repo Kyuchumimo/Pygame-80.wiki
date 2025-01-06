@@ -1,11 +1,13 @@
 # key
-`key [code] -> pressed`
+* `key(code) -> pressed`  
+* `key() -> is_any_pressed`  
 
 ## Parameters
 * **code** : the key code we want to check (1..65)
 
-## Output
-* **pressed** : key is currently pressed (true/false)
+## Returns
+* **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed. 
+* **is_any_pressed** : If no keycode is specified, returns a Boolean value indicating if any key is pressed.
 
 ```
 *** KEYCODES ***
@@ -95,5 +97,6 @@
 |  Ctrl  |  Alt  |                                                       |  Alt  |  Ctrl  |        |  Left |  Down | Rght |
 '-----------------------------------------------------------------------------------------'        '----------------------'
 ```
+
 ## Description
-The function returns _true_ if the key denoted by _keycode_ is pressed.
+The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
