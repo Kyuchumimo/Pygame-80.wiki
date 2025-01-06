@@ -1,8 +1,6 @@
-# mouse
-
 ⚠️ _This function returns a tuple, so it must be unpacked to use it, otherwise it will return an error_
 
-`mouse -> x y left middle right scrollx scrolly`
+* `mouse -> x y left middle right scrollx scrolly`
 
 ## Returns
 * **x y** : coordinates of the mouse pointer
