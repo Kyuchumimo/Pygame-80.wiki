@@ -1,5 +1,4 @@
-## sync
-`sync [mask=0] [bank=0] [tocart=False]`
+* `sync [mask=0] [bank=0] [tocart=False]`
 
 To switch between assets, `sync` can be used to either load contents from a asset to runtime, or save contents from the active runtime to a asset. The function can only be called once per frame.
 
