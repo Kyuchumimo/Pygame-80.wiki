@@ -1,8 +1,7 @@
-# trace
 ⚠️ _color parameter of this API has no effect for Microsoft Windows operating system._  
 🧩 _This function depends on `builtins` Python 3.x built-in module._  
 
-`trace message [color=15]`
+* `trace message [color=15]`
 
 ## Parameters
 * **message** : the message to print in the console.
