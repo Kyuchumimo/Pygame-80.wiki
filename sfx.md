@@ -1,7 +1,6 @@
-# sfx
 🔊 _This function depends on uncompressed WAV sound effects provided in assets/sfx filepath._
 
-`sfx id [note][NOT SUPPORTED] [duration=0] [channel=0] [volume=15] [speed=0][NOT SUPPORTED]`
+* `sfx id [note[NOT SUPPORTED]] [duration=0] [channel=0] [volume=15] [speed=0[NOT SUPPORTED]]`
 
 ...or to stop playing:
 
