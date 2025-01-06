@@ -1,4 +1,4 @@
-* `ellib x y a b color`
+* `ellib [x] [y] [a] [b] [color]`
 
 ## Parameters
 * **x, y** : the coordinates of the ellipse's center
