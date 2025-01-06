@@ -1,7 +1,6 @@
-# font
 🖻 _This function depends on spritesheets provided in assets/spr filepath._
 
-`font text, x, y, [transcolor], [char width], [char height], [fixed=False], [scale=1]`
+* `font text, x, y, [transcolor], [char width], [char height], [fixed=False], [scale=1]`
 
 ## Parameters
 
