@@ -1,9 +1,8 @@
-# map
 🧩 _This function depends on `numpy` library._  
 🖻 _This function depends on tilesets provided in assets/map filepath._  
 🗎 _This function depends on Comma Separated Values (CSV) files provided in assets/map filepath._
 
-`map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]`
+* `map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]`
 
 ## Parameters
 * **x, y** : The coordinates of the top left map cell to be drawn.
