@@ -1,4 +1,4 @@
-* `line x0 y0 x1 y1 color`
+* `line [x0] [y0] [x1] [y1] [color]`
 
 ## Parameters
 * **x0, y0** : the coordinates of the start of the line
