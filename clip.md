@@ -1,7 +1,7 @@
 * `clip` Unsets the clipping region (draws to the full screen)
 * `clip x y width height` Sets the clipping region
 
-**Parameters**
+## Parameters
 * **x, y** : coordinates of the top left of the clipping region
 * **width** : width of the clipping region in pixels
 * **height** : height of the clipping region in pixels
