@@ -1,5 +1,5 @@
-* `keyp(code, hold[NOT SUPPORTED], period[NOT SUPPORTED]) -> pressed`
-* `keyp() -> is_any_pressed`
+* `keyp code hold[NOT SUPPORTED] period[NOT SUPPORTED] -> pressed`
+* `keyp -> is_any_pressed`
 
 ## Parameters
 * **code** : the key code we want to check (1..65)
