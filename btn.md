@@ -1,6 +1,6 @@
 🕹️ _This function by default only supports 1P ID input_
 
-* `btn id -> is_pressed`
+* `btn [id] -> is_pressed`
 * `btn -> GAMEPADS data`
 
 ## Parameters
