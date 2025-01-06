@@ -2,11 +2,9 @@
 
 * `exit`
 
-This function causes program execution to be interrupted.
+This function causes program execution to be terminated.
 
 See the example below for a demo of this behavior.
-
-Once execution is interrupted you are returned to the console.
 
 ## Example
 ![](https://user-images.githubusercontent.com/74131798/137567684-a84dfd87-a812-4c40-8fdf-201d96e9179e.gif)
