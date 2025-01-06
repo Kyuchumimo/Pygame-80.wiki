@@ -1,5 +1,4 @@
-# circb
-`circb x y radius color`
+* `circb x y radius color`
 
 ## Parameters
 * **x, y** : the coordinates of the circle's center
