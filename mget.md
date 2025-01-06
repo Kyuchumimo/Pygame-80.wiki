@@ -1,5 +1,4 @@
-# mget
-`mget x y -> tile_id`
+* `mget [x] [y] -> tile_id`
 
 ## Parameters
 * **x, y** : tilemap coordinates
