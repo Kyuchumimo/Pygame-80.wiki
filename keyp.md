@@ -1,4 +1,4 @@
-* `keyp code hold[NOT SUPPORTED] period[NOT SUPPORTED] -> pressed`
+* `keyp [code] [hold[NOT SUPPORTED]] [period[NOT SUPPORTED]] -> pressed`
 * `keyp -> is_any_pressed`
 
 ## Parameters
