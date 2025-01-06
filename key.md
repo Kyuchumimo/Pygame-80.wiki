@@ -1,5 +1,5 @@
-* `key(code) -> pressed`  
-* `key() -> is_any_pressed`  
+* `key code -> pressed`  
+* `key -> is_any_pressed`  
 
 ## Parameters
 * **code** : the key code we want to check (1..65)
