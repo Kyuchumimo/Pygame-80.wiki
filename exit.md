@@ -1,7 +1,6 @@
-# exit
 🧩 _This function depends on `sys` Python 3.x built-in module._
 
-`exit`
+* `exit`
 
 This function causes program execution to be interrupted.
 
