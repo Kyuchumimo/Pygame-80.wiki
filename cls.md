@@ -1,4 +1,4 @@
-* `cls color=0`
+* `cls [color=0]`
 
 ## Parameters
 
